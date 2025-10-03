@@ -2,6 +2,8 @@
 
 A lightweight (~1k LoC) macOS system tray application that encrypts your DNS queries using DNS over HTTPS (DoH).
 
+![dohproxy menu bar interface](Screenshot-v1.0.png)
+
 ## What It Does
 
 Typical DNS queries are unencrypted, allowing your ISP and others to track your online activity. This application encrypts all DNS traffic through HTTPS, increasing your privacy and limiting observability.
