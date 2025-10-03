@@ -6,7 +6,7 @@ A lightweight (~1k LoC) macOS system tray application that encrypts your DNS que
 
 ## What It Does
 
-Typical DNS queries are unencrypted, allowing your ISP and others to track your online activity. This application encrypts all DNS traffic through HTTPS, increasing your privacy and limiting observability.
+Typical DNS queries are unencrypted, allowing your ISP, network administrators, and savvy wifi peers to track your online activity. This application encrypts all DNS traffic through HTTPS, increasing your privacy and limiting observability.
 
 The app runs in your menu bar and shows real-time statistics about DNS queries being processed.
 
