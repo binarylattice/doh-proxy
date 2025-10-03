@@ -1,2 +1,58 @@
-# doh-proxy
-DNS over HTTPS proxy for MacOS
+# DNS over HTTPS Proxy (dohproxy)
+
+A lightweight macOS system tray application that encrypts your DNS queries using DNS over HTTPS (DoH).
+
+## What It Does
+
+Typical DNS queries are unencrypted, allowing your ISP and others to track your online activity. This application encrypts all DNS traffic through HTTPS, increasing your privacy and limiting observability.
+
+The app runs in your menu bar and shows real-time statistics about DNS queries being processed.
+
+## Features
+
+- Encrypts DNS queries via DNS over HTTPS (DoH)
+- System tray interface with live statistics
+- Supports both UDP and TCP DNS inbound requests
+- Optional automatic startup on login
+- Uses Cloudflare's 1.1.1.1 over IPv4
+
+## Requirements
+
+- macOS 10.14 or later
+- Administrator privileges for installation
+
+## How It Works
+
+The application uses a privilege-separated architecture:
+
+- A system tray app provides the user interface
+- A helper suid binary listens for DNS requests on 127.0.0.1:53
+- DNS queries are forwarded to upstream DoH servers over HTTPS
+
+## Usage
+
+1. Launch the application from your Applications folder. A DNS icon appears in your menu bar showing the proxy status and query statistics.
+
+2. Manually configure 127.0.0.1 as your DNS server in network settings or run the following after connecting to a wifi network for the first time:
+    ```
+    networksetup -setdnsservers Wi-Fi 127.0.0.1
+    ```
+
+## Installation
+
+Download the `.pkg` installer and double-click to install.
+
+## Building
+
+Requires Go 1.24.4 or later:
+
+```bash
+make
+sudo make install
+```
+
+## License
+
+MIT License
+
+Copyright (c) 2025 Binary Lattice
