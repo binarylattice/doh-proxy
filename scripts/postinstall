@@ -1,0 +1,15 @@
+#!/bin/bash
+# postinstall - Set proper permissions for the dohproxy-helper
+
+# Set ownership and permissions for the helper
+APP_PATH="/Applications/dohproxy.app"
+HELPER_PATH="$APP_PATH/Contents/MacOS/dohproxy-helper"
+
+echo "Setting permissions for $HELPER_PATH"
+chown root:wheel "$HELPER_PATH"
+chmod 4755 "$HELPER_PATH" # setuid, readable/executable by everyone
+
+# Verify permissions were set correctly
+ls -la "$HELPER_PATH"
+
+exit 0
