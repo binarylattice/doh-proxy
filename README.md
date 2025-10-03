@@ -1,6 +1,6 @@
 # DNS over HTTPS Proxy (dohproxy)
 
-A lightweight macOS system tray application that encrypts your DNS queries using DNS over HTTPS (DoH).
+A lightweight (~1k LoC) macOS system tray application that encrypts your DNS queries using DNS over HTTPS (DoH).
 
 ## What It Does
 
