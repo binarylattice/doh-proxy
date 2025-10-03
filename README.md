@@ -38,11 +38,7 @@ The application uses a privilege-separated architecture:
     networksetup -setdnsservers Wi-Fi 127.0.0.1
     ```
 
-## Installation
-
-Download the `.pkg` installer and double-click to install.
-
-## Building
+## Building & Installation
 
 Requires Go 1.24.4 or later:
 
