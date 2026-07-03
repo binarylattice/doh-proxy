@@ -1,6 +1,6 @@
 module doh-proxy
 
-go 1.24.4
+go 1.25.0
 
 require (
 	github.com/getlantern/systray v1.2.2
@@ -17,8 +17,8 @@ require (
 	github.com/go-stack/stack v1.8.0 // indirect
 	github.com/oxtoacart/bpool v0.0.0-20190530202638-03653db5a59c // indirect
 	golang.org/x/mod v0.24.0 // indirect
-	golang.org/x/net v0.40.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
 	golang.org/x/sync v0.14.0 // indirect
-	golang.org/x/sys v0.33.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
 	golang.org/x/tools v0.33.0 // indirect
 )
